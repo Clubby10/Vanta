@@ -1,4 +1,49 @@
+# Local IDE settings
 /.idea/
-/cmake-build-*/
-/build/
+/.vs/
+*.vcxproj.user
 /CMakeUserPresets.json
+
+# CMake build trees, including downloaded dependencies and previews
+/build/
+/build-*/
+/cmake-build-*/
+/out/
+
+# CMake, Ninja and Visual Studio files from in-source builds
+/.cmake/
+/_deps/
+/CMakeCache.txt
+/CMakeFiles/
+/cmake_install.cmake
+/compile_commands.json
+/CTestTestfile.cmake
+/Testing/
+/build.ninja
+/.ninja_*
+/*.sln
+/*.vcxproj
+/*.vcxproj.filters
+/Debug/
+/Release/
+/RelWithDebInfo/
+/MinSizeRel/
+
+# Compiled binaries, libraries and debug files
+*.dll
+*.exe
+*.o
+*.obj
+*.a
+*.lib
+*.exp
+*.pdb
+*.ilk
+
+# Local ImGui settings and preview captures
+/imgui.ini
+/imgui_log.txt
+/preview.bmp
+/preview.png
+/small.bmp
+/small.png
